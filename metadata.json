@@ -1,0 +1,6 @@
+{
+  "name": "PharmaFlow",
+  "description": "Smart Pharmaceutical Distribution Warehouse & Order Fulfillment System with automated priority scoring, FEFO batch allocation, exception handling, and picker navigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
